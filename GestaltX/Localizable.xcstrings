@@ -27636,7 +27636,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Импортировать"
+            "value": "Импорт"
           }
         },
         "tr": {
@@ -41596,7 +41596,7 @@
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Temas del marcador"
+            "value": "Temas de teclas"
           }
         },
         "fa": {
@@ -41620,19 +41620,19 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Темы номеронабирателя"
+            "value": "Темы клавиш"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tuş Takımı Temaları"
+            "value": "Tuş Temaları"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chủ đề bàn phím số"
+            "value": "Chủ đề phím"
           }
         },
         "zh-Hant-HK": {
